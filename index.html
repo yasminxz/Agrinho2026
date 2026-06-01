@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - O Futuro no Campo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Agrinho 2026</h1>
+            <p>O Futuro no Campo: O que é AgroTech?</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="card">
+            <h2>O que é AgroTech?</h2>
+            <p>AgroTech (ou AgTech) é a junção de <strong>Agronegócio</strong> com <strong>Tecnologia</strong>. Refere-se ao uso de inovações tecnológicas para melhorar a eficiência, a produtividade e a sustentabilidade na produção de alimentos.</p>
+        </section>
+
+        <section class="card">
+            <h2>Tecnologias que Transformam o Campo</h2>
+            <p>Clique nos botões abaixo para entender como a tecnologia está mudando o ecossistema rural:</p>
+            
+            <div class="botoes-tech">
+                <button onclick="mostrarInfo('drones')">Drones e Satélites</button>
+                <button onclick="mostrarInfo('ia')">Inteligência Artificial</button>
+                <button onclick="mostrarInfo('iot')">Sensores IoT</button>
+            </div>
+
+            <div id="painel-info" class="painel-escondido">
+                <p id="texto-info">Selecione uma tecnologia acima para ver os detalhes.</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>O Impacto no Futuro</h2>
+            <p>Mais do que produzir em larga escala, a tecnologia permite uma produção <strong>sustentável</strong>. Com dados precisos, o produtor economiza água, reduz o uso de defensivos agrícolas e protege o solo para as próximas gerações.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho - O Futuro no Campo. Desenvolvido com fins educativos.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
